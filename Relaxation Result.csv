@@ -1,0 +1,381 @@
+index0,index1,x.val
+Bonsor,China Creek,0.0
+Bonsor,Hastings,0.0
+Bonsor,Kensington,0.5
+Bonsor,Kirkstone,0.0
+Bonsor,Leeside,0.0
+Bonsor,Mahon,0.0
+Bonsor,Mount Pleasant,0.0
+Bonsor,Parkgate,0.0
+Bonsor,Pomo Rotary,0.0
+Bonsor,Queen's Park,0.0
+Bonsor,Queensborough,0.5
+Bonsor,Quilchena,0.0
+Bonsor,Railside,0.0
+Bonsor,Strathcona,0.0
+Bonsor,The Courts,0.0
+Bonsor,The Plaza,0.0
+Bonsor,Town Centre,0.0
+Bonsor,UBC,0.0
+Bonsor,Victoria,0.0
+China Creek,Bonsor,0.0
+China Creek,Hastings,0.0
+China Creek,Kensington,0.5
+China Creek,Kirkstone,0.0
+China Creek,Leeside,0.0
+China Creek,Mahon,0.0
+China Creek,Mount Pleasant,0.5
+China Creek,Parkgate,0.0
+China Creek,Pomo Rotary,0.0
+China Creek,Queen's Park,0.0
+China Creek,Queensborough,0.0
+China Creek,Quilchena,0.0
+China Creek,Railside,0.0
+China Creek,Strathcona,0.0
+China Creek,The Courts,0.0
+China Creek,The Plaza,0.0
+China Creek,Town Centre,0.0
+China Creek,UBC,0.0
+China Creek,Victoria,0.0
+Hastings,Bonsor,0.0
+Hastings,China Creek,0.0
+Hastings,Kensington,0.0
+Hastings,Kirkstone,0.0
+Hastings,Leeside,1.0
+Hastings,Mahon,0.0
+Hastings,Mount Pleasant,0.0
+Hastings,Parkgate,0.0
+Hastings,Pomo Rotary,0.0
+Hastings,Queen's Park,0.0
+Hastings,Queensborough,0.0
+Hastings,Quilchena,0.0
+Hastings,Railside,0.0
+Hastings,Strathcona,0.0
+Hastings,The Courts,0.0
+Hastings,The Plaza,0.0
+Hastings,Town Centre,0.0
+Hastings,UBC,0.0
+Hastings,Victoria,0.0
+Kensington,Bonsor,0.5
+Kensington,China Creek,0.5
+Kensington,Hastings,0.0
+Kensington,Kirkstone,0.0
+Kensington,Leeside,0.0
+Kensington,Mahon,0.0
+Kensington,Mount Pleasant,0.0
+Kensington,Parkgate,0.0
+Kensington,Pomo Rotary,0.0
+Kensington,Queen's Park,0.0
+Kensington,Queensborough,0.0
+Kensington,Quilchena,0.0
+Kensington,Railside,0.0
+Kensington,Strathcona,0.0
+Kensington,The Courts,0.0
+Kensington,The Plaza,0.0
+Kensington,Town Centre,0.0
+Kensington,UBC,0.0
+Kensington,Victoria,0.0
+Kirkstone,Bonsor,0.0
+Kirkstone,China Creek,0.0
+Kirkstone,Hastings,0.0
+Kirkstone,Kensington,0.0
+Kirkstone,Leeside,0.0
+Kirkstone,Mahon,1.0
+Kirkstone,Mount Pleasant,0.0
+Kirkstone,Parkgate,0.0
+Kirkstone,Pomo Rotary,0.0
+Kirkstone,Queen's Park,0.0
+Kirkstone,Queensborough,0.0
+Kirkstone,Quilchena,0.0
+Kirkstone,Railside,0.0
+Kirkstone,Strathcona,0.0
+Kirkstone,The Courts,0.0
+Kirkstone,The Plaza,0.0
+Kirkstone,Town Centre,0.0
+Kirkstone,UBC,0.0
+Kirkstone,Victoria,0.0
+Leeside,Bonsor,0.0
+Leeside,China Creek,0.0
+Leeside,Hastings,0.0
+Leeside,Kensington,0.0
+Leeside,Kirkstone,0.0
+Leeside,Mahon,0.0
+Leeside,Mount Pleasant,0.0
+Leeside,Parkgate,1.0
+Leeside,Pomo Rotary,0.0
+Leeside,Queen's Park,0.0
+Leeside,Queensborough,0.0
+Leeside,Quilchena,0.0
+Leeside,Railside,0.0
+Leeside,Strathcona,0.0
+Leeside,The Courts,0.0
+Leeside,The Plaza,0.0
+Leeside,Town Centre,0.0
+Leeside,UBC,0.0
+Leeside,Victoria,0.0
+Mahon,Bonsor,0.0
+Mahon,China Creek,0.0
+Mahon,Hastings,0.0
+Mahon,Kensington,0.0
+Mahon,Kirkstone,0.0
+Mahon,Leeside,0.0
+Mahon,Mount Pleasant,0.0
+Mahon,Parkgate,0.0
+Mahon,Pomo Rotary,0.0
+Mahon,Queen's Park,0.0
+Mahon,Queensborough,0.0
+Mahon,Quilchena,0.0
+Mahon,Railside,0.0
+Mahon,Strathcona,0.0
+Mahon,The Courts,0.0
+Mahon,The Plaza,0.5
+Mahon,Town Centre,0.0
+Mahon,UBC,0.5
+Mahon,Victoria,0.0
+Mount Pleasant,Bonsor,0.0
+Mount Pleasant,China Creek,0.5
+Mount Pleasant,Hastings,0.0
+Mount Pleasant,Kensington,0.0
+Mount Pleasant,Kirkstone,0.0
+Mount Pleasant,Leeside,0.0
+Mount Pleasant,Mahon,0.0
+Mount Pleasant,Parkgate,0.0
+Mount Pleasant,Pomo Rotary,0.0
+Mount Pleasant,Queen's Park,0.0
+Mount Pleasant,Queensborough,0.0
+Mount Pleasant,Quilchena,0.5
+Mount Pleasant,Railside,0.0
+Mount Pleasant,Strathcona,0.0
+Mount Pleasant,The Courts,0.0
+Mount Pleasant,The Plaza,0.0
+Mount Pleasant,Town Centre,0.0
+Mount Pleasant,UBC,0.0
+Mount Pleasant,Victoria,0.0
+Parkgate,Bonsor,0.0
+Parkgate,China Creek,0.0
+Parkgate,Hastings,0.0
+Parkgate,Kensington,0.0
+Parkgate,Kirkstone,1.0
+Parkgate,Leeside,0.0
+Parkgate,Mahon,0.0
+Parkgate,Mount Pleasant,0.0
+Parkgate,Pomo Rotary,0.0
+Parkgate,Queen's Park,0.0
+Parkgate,Queensborough,0.0
+Parkgate,Quilchena,0.0
+Parkgate,Railside,0.0
+Parkgate,Strathcona,0.0
+Parkgate,The Courts,0.0
+Parkgate,The Plaza,0.0
+Parkgate,Town Centre,0.0
+Parkgate,UBC,0.0
+Parkgate,Victoria,0.0
+Pomo Rotary,Bonsor,0.0
+Pomo Rotary,China Creek,0.0
+Pomo Rotary,Hastings,0.0
+Pomo Rotary,Kensington,0.0
+Pomo Rotary,Kirkstone,0.0
+Pomo Rotary,Leeside,0.0
+Pomo Rotary,Mahon,0.0
+Pomo Rotary,Mount Pleasant,0.0
+Pomo Rotary,Parkgate,0.0
+Pomo Rotary,Queen's Park,0.5
+Pomo Rotary,Queensborough,0.0
+Pomo Rotary,Quilchena,0.0
+Pomo Rotary,Railside,0.5
+Pomo Rotary,Strathcona,0.0
+Pomo Rotary,The Courts,0.0
+Pomo Rotary,The Plaza,0.0
+Pomo Rotary,Town Centre,0.0
+Pomo Rotary,UBC,0.0
+Pomo Rotary,Victoria,0.0
+Queen's Park,Bonsor,0.0
+Queen's Park,China Creek,0.0
+Queen's Park,Hastings,0.0
+Queen's Park,Kensington,0.0
+Queen's Park,Kirkstone,0.0
+Queen's Park,Leeside,0.0
+Queen's Park,Mahon,0.0
+Queen's Park,Mount Pleasant,0.0
+Queen's Park,Parkgate,0.0
+Queen's Park,Pomo Rotary,0.5
+Queen's Park,Queensborough,0.5
+Queen's Park,Quilchena,0.0
+Queen's Park,Railside,0.0
+Queen's Park,Strathcona,0.0
+Queen's Park,The Courts,0.0
+Queen's Park,The Plaza,0.0
+Queen's Park,Town Centre,0.0
+Queen's Park,UBC,0.0
+Queen's Park,Victoria,0.0
+Queensborough,Bonsor,0.5
+Queensborough,China Creek,0.0
+Queensborough,Hastings,0.0
+Queensborough,Kensington,0.0
+Queensborough,Kirkstone,0.0
+Queensborough,Leeside,0.0
+Queensborough,Mahon,0.0
+Queensborough,Mount Pleasant,0.0
+Queensborough,Parkgate,0.0
+Queensborough,Pomo Rotary,0.0
+Queensborough,Queen's Park,0.5
+Queensborough,Quilchena,0.0
+Queensborough,Railside,0.0
+Queensborough,Strathcona,0.0
+Queensborough,The Courts,0.0
+Queensborough,The Plaza,0.0
+Queensborough,Town Centre,0.0
+Queensborough,UBC,0.0
+Queensborough,Victoria,0.0
+Quilchena,Bonsor,0.0
+Quilchena,China Creek,0.0
+Quilchena,Hastings,0.0
+Quilchena,Kensington,0.0
+Quilchena,Kirkstone,0.0
+Quilchena,Leeside,0.0
+Quilchena,Mahon,0.0
+Quilchena,Mount Pleasant,0.5
+Quilchena,Parkgate,0.0
+Quilchena,Pomo Rotary,0.0
+Quilchena,Queen's Park,0.0
+Quilchena,Queensborough,0.0
+Quilchena,Railside,0.0
+Quilchena,Strathcona,0.0
+Quilchena,The Courts,0.0
+Quilchena,The Plaza,0.0
+Quilchena,Town Centre,0.0
+Quilchena,UBC,0.5
+Quilchena,Victoria,0.0
+Railside,Bonsor,0.0
+Railside,China Creek,0.0
+Railside,Hastings,0.0
+Railside,Kensington,0.0
+Railside,Kirkstone,0.0
+Railside,Leeside,0.0
+Railside,Mahon,0.0
+Railside,Mount Pleasant,0.0
+Railside,Parkgate,0.0
+Railside,Pomo Rotary,0.0
+Railside,Queen's Park,0.0
+Railside,Queensborough,0.0
+Railside,Quilchena,0.0
+Railside,Strathcona,0.0
+Railside,The Courts,0.0
+Railside,The Plaza,0.0
+Railside,Town Centre,0.0
+Railside,UBC,0.0
+Railside,Victoria,1.0
+Strathcona,Bonsor,0.0
+Strathcona,China Creek,0.0
+Strathcona,Hastings,0.0
+Strathcona,Kensington,0.0
+Strathcona,Kirkstone,0.0
+Strathcona,Leeside,0.0
+Strathcona,Mahon,0.0
+Strathcona,Mount Pleasant,0.0
+Strathcona,Parkgate,0.0
+Strathcona,Pomo Rotary,0.0
+Strathcona,Queen's Park,0.0
+Strathcona,Queensborough,0.0
+Strathcona,Quilchena,0.0
+Strathcona,Railside,0.0
+Strathcona,The Courts,1.0
+Strathcona,The Plaza,0.0
+Strathcona,Town Centre,0.0
+Strathcona,UBC,0.0
+Strathcona,Victoria,0.0
+The Courts,Bonsor,0.0
+The Courts,China Creek,0.0
+The Courts,Hastings,1.0
+The Courts,Kensington,0.0
+The Courts,Kirkstone,0.0
+The Courts,Leeside,0.0
+The Courts,Mahon,0.0
+The Courts,Mount Pleasant,0.0
+The Courts,Parkgate,0.0
+The Courts,Pomo Rotary,0.0
+The Courts,Queen's Park,0.0
+The Courts,Queensborough,0.0
+The Courts,Quilchena,0.0
+The Courts,Railside,0.0
+The Courts,Strathcona,0.0
+The Courts,The Plaza,0.0
+The Courts,Town Centre,0.0
+The Courts,UBC,0.0
+The Courts,Victoria,0.0
+The Plaza,Bonsor,0.0
+The Plaza,China Creek,0.0
+The Plaza,Hastings,0.0
+The Plaza,Kensington,0.0
+The Plaza,Kirkstone,0.0
+The Plaza,Leeside,0.0
+The Plaza,Mahon,0.0
+The Plaza,Mount Pleasant,0.0
+The Plaza,Parkgate,0.0
+The Plaza,Pomo Rotary,0.0
+The Plaza,Queen's Park,0.0
+The Plaza,Queensborough,0.0
+The Plaza,Quilchena,0.0
+The Plaza,Railside,0.0
+The Plaza,Strathcona,1.0
+The Plaza,The Courts,0.0
+The Plaza,Town Centre,0.0
+The Plaza,UBC,0.0
+The Plaza,Victoria,0.0
+Town Centre,Bonsor,0.0
+Town Centre,China Creek,0.0
+Town Centre,Hastings,0.0
+Town Centre,Kensington,0.0
+Town Centre,Kirkstone,0.0
+Town Centre,Leeside,0.0
+Town Centre,Mahon,0.0
+Town Centre,Mount Pleasant,0.0
+Town Centre,Parkgate,0.0
+Town Centre,Pomo Rotary,0.5
+Town Centre,Queen's Park,0.0
+Town Centre,Queensborough,0.0
+Town Centre,Quilchena,0.0
+Town Centre,Railside,0.5
+Town Centre,Strathcona,0.0
+Town Centre,The Courts,0.0
+Town Centre,The Plaza,0.0
+Town Centre,UBC,0.0
+Town Centre,Victoria,0.0
+UBC,Bonsor,0.0
+UBC,China Creek,0.0
+UBC,Hastings,0.0
+UBC,Kensington,0.0
+UBC,Kirkstone,0.0
+UBC,Leeside,0.0
+UBC,Mahon,0.0
+UBC,Mount Pleasant,0.0
+UBC,Parkgate,0.0
+UBC,Pomo Rotary,0.0
+UBC,Queen's Park,0.0
+UBC,Queensborough,0.0
+UBC,Quilchena,0.5
+UBC,Railside,0.0
+UBC,Strathcona,0.0
+UBC,The Courts,0.0
+UBC,The Plaza,0.5
+UBC,Town Centre,0.0
+UBC,Victoria,0.0
+Victoria,Bonsor,0.0
+Victoria,China Creek,0.0
+Victoria,Hastings,0.0
+Victoria,Kensington,0.0
+Victoria,Kirkstone,0.0
+Victoria,Leeside,0.0
+Victoria,Mahon,0.0
+Victoria,Mount Pleasant,0.0
+Victoria,Parkgate,0.0
+Victoria,Pomo Rotary,0.0
+Victoria,Queen's Park,0.0
+Victoria,Queensborough,0.0
+Victoria,Quilchena,0.0
+Victoria,Railside,0.0
+Victoria,Strathcona,0.0
+Victoria,The Courts,0.0
+Victoria,The Plaza,0.0
+Victoria,Town Centre,1.0
+Victoria,UBC,0.0

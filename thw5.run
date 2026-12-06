@@ -1,0 +1,12 @@
+reset;
+
+option solver cplex;
+
+model Q1_All2.mod;
+
+data thw5.dat;
+
+solve;
+
+display x, z;
+

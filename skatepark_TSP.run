@@ -1,0 +1,9 @@
+reset;
+
+model skatepark_TSP.mod; 
+data skatepark_TSP.dat;
+
+option presolve 0;
+option solver cplex; 
+
+solve;
