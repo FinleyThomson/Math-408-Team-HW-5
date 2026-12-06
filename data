@@ -9,7 +9,9 @@ distances = pd.read_csv("Pairwise Distances.csv", index_col = 0)
 ampl.set["V"] = distances.index.to_list()
 ampl.set["S"] = ["Bonsor", "Queensborough", "Queen's Park"]
 ampl.set["T"] = ["Mahon", "Kirkstone", "Parkgate"]
-ampl.set["U"] = ["Pomo Rotary", "Railside", "Victoria"]
+ampl.set["U"] = ["Town Centre", "Railside", "Victoria"]
+ampl.set["P"] = ["Pomo Rotary", "Railside", "Victoria", "Town Centre"]
+
 ampl.param["d"] = distances.stack().to_dict()
 
 ampl.option["solver"] = "cplex"
