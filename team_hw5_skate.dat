@@ -1,0 +1,442 @@
+
+data;
+set V :=
+     'Leeside'
+     'Hastings'
+     'Quilchena'
+     'Pomo Rotary'
+     'Railside'
+     'The Plaza'
+     'Bonsor'
+     'Strathcona'
+     'Kensington'
+     'Mahon'
+     'The Courts'
+     'China Creek'
+     'Mount Pleasant'
+     'Kirkstone'
+     'Parkgate'
+     'Queensborough'
+     'UBC'
+     "Queen's Park"
+     'Town Centre'
+     'Victoria';
+set S :=
+     'Bonsor'
+     'Queensborough'
+     "Queen's Park";
+set T :=
+     'Mahon'
+     'Kirkstone'
+     'Parkgate';
+set U :=
+     'Town Centre'
+     'Railside'
+     'Victoria';
+set P :=
+     'Pomo Rotary'
+     'Railside'
+     'Victoria'
+     'Town Centre';
+param d :=
+     ['Leeside','Leeside'] 0
+     ['Leeside','Hastings'] 1.02
+     ['Leeside','Quilchena'] 9.32
+     ['Leeside','Pomo Rotary'] 13.41
+     ['Leeside','Railside'] 18.43
+     ['Leeside','The Plaza'] 5.22
+     ['Leeside','Bonsor'] 6.82
+     ['Leeside','Strathcona'] 3.9
+     ['Leeside','Kensington'] 5.78
+     ['Leeside','Mahon'] 6.12
+     ['Leeside','The Courts'] 3.08
+     ['Leeside','China Creek'] 4.04
+     ['Leeside','Mount Pleasant'] 5.97
+     ['Leeside','Kirkstone'] 5.56
+     ['Leeside','Parkgate'] 6.09
+     ['Leeside','Queensborough'] 12.39
+     ['Leeside','UBC'] 15.58
+     ['Leeside',"Queen's Park"] 11.91
+     ['Leeside','Town Centre'] 17.83
+     ['Leeside','Victoria'] 20.55
+     ['Hastings','Leeside'] 1.02
+     ['Hastings','Hastings'] 0
+     ['Hastings','Quilchena'] 8.3
+     ['Hastings','Pomo Rotary'] 14.29
+     ['Hastings','Railside'] 19.25
+     ['Hastings','The Plaza'] 4.35
+     ['Hastings','Bonsor'] 6.72
+     ['Hastings','Strathcona'] 3
+     ['Hastings','Kensington'] 4.88
+     ['Hastings','Mahon'] 6.09
+     ['Hastings','The Courts'] 2.16
+     ['Hastings','China Creek'] 3.02
+     ['Hastings','Mount Pleasant'] 4.95
+     ['Hastings','Kirkstone'] 6.03
+     ['Hastings','Parkgate'] 7.1
+     ['Hastings','Queensborough'] 12.42
+     ['Hastings','UBC'] 14.65
+     ['Hastings',"Queen's Park"] 12.29
+     ['Hastings','Town Centre'] 18.73
+     ['Hastings','Victoria'] 21.44
+     ['Quilchena','Leeside'] 9.32
+     ['Quilchena','Hastings'] 8.3
+     ['Quilchena','Quilchena'] 0
+     ['Quilchena','Pomo Rotary'] 22.13
+     ['Quilchena','Railside'] 26.83
+     ['Quilchena','The Plaza'] 4.94
+     ['Quilchena','Bonsor'] 11.15
+     ['Quilchena','Strathcona'] 5.76
+     ['Quilchena','Kensington'] 5.32
+     ['Quilchena','Mahon'] 10.02
+     ['Quilchena','The Courts'] 6.42
+     ['Quilchena','China Creek'] 5.32
+     ['Quilchena','Mount Pleasant'] 3.36
+     ['Quilchena','Kirkstone'] 12.16
+     ['Quilchena','Parkgate'] 15.26
+     ['Quilchena','Queensborough'] 16.17
+     ['Quilchena','UBC'] 7.29
+     ['Quilchena',"Queen's Park"] 17.98
+     ['Quilchena','Town Centre'] 26.66
+     ['Quilchena','Victoria'] 29.29
+     ['Pomo Rotary','Leeside'] 13.41
+     ['Pomo Rotary','Hastings'] 14.29
+     ['Pomo Rotary','Quilchena'] 22.13
+     ['Pomo Rotary','Pomo Rotary'] 0
+     ['Pomo Rotary','Railside'] 5.17
+     ['Pomo Rotary','The Plaza'] 18.62
+     ['Pomo Rotary','Bonsor'] 12.47
+     ['Pomo Rotary','Strathcona'] 17.28
+     ['Pomo Rotary','Kensington'] 17.18
+     ['Pomo Rotary','Mahon'] 17.91
+     ['Pomo Rotary','The Courts'] 16.45
+     ['Pomo Rotary','China Creek'] 16.94
+     ['Pomo Rotary','Mount Pleasant'] 18.92
+     ['Pomo Rotary','Kirkstone'] 15.38
+     ['Pomo Rotary','Parkgate'] 9.9
+     ['Pomo Rotary','Queensborough'] 12.51
+     ['Pomo Rotary','UBC'] 28.91
+     ['Pomo Rotary',"Queen's Park"] 8.35
+     ['Pomo Rotary','Town Centre'] 4.54
+     ['Pomo Rotary','Victoria'] 7.17
+     ['Railside','Leeside'] 18.43
+     ['Railside','Hastings'] 19.25
+     ['Railside','Quilchena'] 26.83
+     ['Railside','Pomo Rotary'] 5.17
+     ['Railside','Railside'] 0
+     ['Railside','The Plaza'] 23.6
+     ['Railside','Bonsor'] 16.46
+     ['Railside','Strathcona'] 22.25
+     ['Railside','Kensington'] 21.7
+     ['Railside','Mahon'] 23.07
+     ['Railside','The Courts'] 21.42
+     ['Railside','China Creek'] 21.77
+     ['Railside','Mount Pleasant'] 23.72
+     ['Railside','Kirkstone'] 20.53
+     ['Railside','Parkgate'] 15.03
+     ['Railside','Queensborough'] 14.85
+     ['Railside','UBC'] 33.77
+     ['Railside',"Queen's Park"] 10.73
+     ['Railside','Town Centre'] 2.72
+     ['Railside','Victoria'] 3.2
+     ['The Plaza','Leeside'] 5.22
+     ['The Plaza','Hastings'] 4.35
+     ['The Plaza','Quilchena'] 4.94
+     ['The Plaza','Pomo Rotary'] 18.62
+     ['The Plaza','Railside'] 23.6
+     ['The Plaza','The Plaza'] 0
+     ['The Plaza','Bonsor'] 9.83
+     ['The Plaza','Strathcona'] 1.35
+     ['The Plaza','Kensington'] 5.03
+     ['The Plaza','Mahon'] 5.3
+     ['The Plaza','The Courts'] 2.19
+     ['The Plaza','China Creek'] 2.58
+     ['The Plaza','Mount Pleasant'] 2.35
+     ['The Plaza','Kirkstone'] 7.22
+     ['The Plaza','Parkgate'] 10.66
+     ['The Plaza','Queensborough'] 15.54
+     ['The Plaza','UBC'] 10.4
+     ['The Plaza',"Queen's Park"] 16.17
+     ['The Plaza','Town Centre'] 23.05
+     ['The Plaza','Victoria'] 25.76
+     ['Bonsor','Leeside'] 6.82
+     ['Bonsor','Hastings'] 6.72
+     ['Bonsor','Quilchena'] 11.15
+     ['Bonsor','Pomo Rotary'] 12.47
+     ['Bonsor','Railside'] 16.46
+     ['Bonsor','The Plaza'] 9.83
+     ['Bonsor','Bonsor'] 0
+     ['Bonsor','Strathcona'] 8.67
+     ['Bonsor','Kensington'] 5.85
+     ['Bonsor','Mahon'] 12.81
+     ['Bonsor','The Courts'] 8.05
+     ['Bonsor','China Creek'] 7.28
+     ['Bonsor','Mount Pleasant'] 8.72
+     ['Bonsor','Kirkstone'] 12.3
+     ['Bonsor','Parkgate'] 10.61
+     ['Bonsor','Queensborough'] 5.76
+     ['Bonsor','UBC'] 18.43
+     ['Bonsor',"Queen's Park"] 6.83
+     ['Bonsor','Town Centre'] 16.9
+     ['Bonsor','Victoria'] 19.28
+     ['Strathcona','Leeside'] 3.9
+     ['Strathcona','Hastings'] 3
+     ['Strathcona','Quilchena'] 5.76
+     ['Strathcona','Pomo Rotary'] 17.28
+     ['Strathcona','Railside'] 22.25
+     ['Strathcona','The Plaza'] 1.35
+     ['Strathcona','Bonsor'] 8.67
+     ['Strathcona','Strathcona'] 0
+     ['Strathcona','Kensington'] 4.44
+     ['Strathcona','Mahon'] 5.31
+     ['Strathcona','The Courts'] 0.84
+     ['Strathcona','China Creek'] 1.72
+     ['Strathcona','Mount Pleasant'] 2.61
+     ['Strathcona','Kirkstone'] 6.69
+     ['Strathcona','Parkgate'] 9.55
+     ['Strathcona','Queensborough'] 14.42
+     ['Strathcona','UBC'] 11.68
+     ['Strathcona',"Queen's Park"] 14.89
+     ['Strathcona','Town Centre'] 21.72
+     ['Strathcona','Victoria'] 24.43
+     ['Kensington','Leeside'] 5.78
+     ['Kensington','Hastings'] 4.88
+     ['Kensington','Quilchena'] 5.32
+     ['Kensington','Pomo Rotary'] 17.18
+     ['Kensington','Railside'] 21.7
+     ['Kensington','The Plaza'] 5.03
+     ['Kensington','Bonsor'] 5.85
+     ['Kensington','Strathcona'] 4.44
+     ['Kensington','Kensington'] 0
+     ['Kensington','Mahon'] 9.71
+     ['Kensington','The Courts'] 4.35
+     ['Kensington','China Creek'] 2.74
+     ['Kensington','Mount Pleasant'] 3.15
+     ['Kensington','Kirkstone'] 10.6
+     ['Kensington','Parkgate'] 11.77
+     ['Kensington','Queensborough'] 11.13
+     ['Kensington','UBC'] 12.58
+     ['Kensington',"Queen's Park"] 12.67
+     ['Kensington','Town Centre'] 21.72
+     ['Kensington','Victoria'] 24.28
+     ['Mahon','Leeside'] 6.12
+     ['Mahon','Hastings'] 6.09
+     ['Mahon','Quilchena'] 10.02
+     ['Mahon','Pomo Rotary'] 17.91
+     ['Mahon','Railside'] 23.07
+     ['Mahon','The Plaza'] 5.3
+     ['Mahon','Bonsor'] 12.81
+     ['Mahon','Strathcona'] 5.31
+     ['Mahon','Kensington'] 9.71
+     ['Mahon','Mahon'] 0
+     ['Mahon','The Courts'] 5.39
+     ['Mahon','China Creek'] 6.97
+     ['Mahon','Mount Pleasant'] 7.62
+     ['Mahon','Kirkstone'] 2.98
+     ['Mahon','Parkgate'] 8.3
+     ['Mahon','Queensborough'] 18.48
+     ['Mahon','UBC'] 13.61
+     ['Mahon',"Queen's Park"] 17.92
+     ['Mahon','Town Centre'] 21.93
+     ['Mahon','Victoria'] 24.68
+     ['The Courts','Leeside'] 3.08
+     ['The Courts','Hastings'] 2.16
+     ['The Courts','Quilchena'] 6.42
+     ['The Courts','Pomo Rotary'] 16.45
+     ['The Courts','Railside'] 21.42
+     ['The Courts','The Plaza'] 2.19
+     ['The Courts','Bonsor'] 8.05
+     ['The Courts','Strathcona'] 0.84
+     ['The Courts','Kensington'] 4.35
+     ['The Courts','Mahon'] 5.39
+     ['The Courts','The Courts'] 0
+     ['The Courts','China Creek'] 1.68
+     ['The Courts','Mount Pleasant'] 3.14
+     ['The Courts','Kirkstone'] 6.38
+     ['The Courts','Parkgate'] 8.84
+     ['The Courts','Queensborough'] 13.82
+     ['The Courts','UBC'] 12.51
+     ['The Courts',"Queen's Park"] 14.14
+     ['The Courts','Town Centre'] 20.89
+     ['The Courts','Victoria'] 23.6
+     ['China Creek','Leeside'] 4.04
+     ['China Creek','Hastings'] 3.02
+     ['China Creek','Quilchena'] 5.32
+     ['China Creek','Pomo Rotary'] 16.94
+     ['China Creek','Railside'] 21.77
+     ['China Creek','The Plaza'] 2.58
+     ['China Creek','Bonsor'] 7.28
+     ['China Creek','Strathcona'] 1.72
+     ['China Creek','Kensington'] 2.74
+     ['China Creek','Mahon'] 6.97
+     ['China Creek','The Courts'] 1.68
+     ['China Creek','China Creek'] 0
+     ['China Creek','Mount Pleasant'] 1.99
+     ['China Creek','Kirkstone'] 8.05
+     ['China Creek','Parkgate'] 10.09
+     ['China Creek','Queensborough'] 12.97
+     ['China Creek','UBC'] 12
+     ['China Creek',"Queen's Park"] 13.77
+     ['China Creek','Town Centre'] 21.45
+     ['China Creek','Victoria'] 24.12
+     ['Mount Pleasant','Leeside'] 5.97
+     ['Mount Pleasant','Hastings'] 4.95
+     ['Mount Pleasant','Quilchena'] 3.36
+     ['Mount Pleasant','Pomo Rotary'] 18.92
+     ['Mount Pleasant','Railside'] 23.72
+     ['Mount Pleasant','The Plaza'] 2.35
+     ['Mount Pleasant','Bonsor'] 8.72
+     ['Mount Pleasant','Strathcona'] 2.61
+     ['Mount Pleasant','Kensington'] 3.15
+     ['Mount Pleasant','Mahon'] 7.62
+     ['Mount Pleasant','The Courts'] 3.14
+     ['Mount Pleasant','China Creek'] 1.99
+     ['Mount Pleasant','Mount Pleasant'] 0
+     ['Mount Pleasant','Kirkstone'] 9.28
+     ['Mount Pleasant','Parkgate'] 11.93
+     ['Mount Pleasant','Queensborough'] 14.21
+     ['Mount Pleasant','UBC'] 10.08
+     ['Mount Pleasant',"Queen's Park"] 15.41
+     ['Mount Pleasant','Town Centre'] 23.43
+     ['Mount Pleasant','Victoria'] 26.09
+     ['Kirkstone','Leeside'] 5.56
+     ['Kirkstone','Hastings'] 6.03
+     ['Kirkstone','Quilchena'] 12.16
+     ['Kirkstone','Pomo Rotary'] 15.38
+     ['Kirkstone','Railside'] 20.53
+     ['Kirkstone','The Plaza'] 7.22
+     ['Kirkstone','Bonsor'] 12.3
+     ['Kirkstone','Strathcona'] 6.69
+     ['Kirkstone','Kensington'] 10.6
+     ['Kirkstone','Mahon'] 2.98
+     ['Kirkstone','The Courts'] 6.38
+     ['Kirkstone','China Creek'] 8.05
+     ['Kirkstone','Mount Pleasant'] 9.28
+     ['Kirkstone','Kirkstone'] 0
+     ['Kirkstone','Parkgate'] 5.55
+     ['Kirkstone','Queensborough'] 17.66
+     ['Kirkstone','UBC'] 16.47
+     ['Kirkstone',"Queen's Park"] 16.46
+     ['Kirkstone','Town Centre'] 19.23
+     ['Kirkstone','Victoria'] 21.97
+     ['Parkgate','Leeside'] 6.09
+     ['Parkgate','Hastings'] 7.1
+     ['Parkgate','Quilchena'] 15.26
+     ['Parkgate','Pomo Rotary'] 9.9
+     ['Parkgate','Railside'] 15.03
+     ['Parkgate','The Plaza'] 10.66
+     ['Parkgate','Bonsor'] 10.61
+     ['Parkgate','Strathcona'] 9.55
+     ['Parkgate','Kensington'] 11.77
+     ['Parkgate','Mahon'] 8.3
+     ['Parkgate','The Courts'] 8.84
+     ['Parkgate','China Creek'] 10.09
+     ['Parkgate','Mount Pleasant'] 11.93
+     ['Parkgate','Kirkstone'] 5.55
+     ['Parkgate','Parkgate'] 0
+     ['Parkgate','Queensborough'] 14.82
+     ['Parkgate','UBC'] 20.9
+     ['Parkgate',"Queen's Park"] 12.52
+     ['Parkgate','Town Centre'] 13.68
+     ['Parkgate','Victoria'] 16.42
+     ['Queensborough','Leeside'] 12.39
+     ['Queensborough','Hastings'] 12.42
+     ['Queensborough','Quilchena'] 16.17
+     ['Queensborough','Pomo Rotary'] 12.51
+     ['Queensborough','Railside'] 14.85
+     ['Queensborough','The Plaza'] 15.54
+     ['Queensborough','Bonsor'] 5.76
+     ['Queensborough','Strathcona'] 14.42
+     ['Queensborough','Kensington'] 11.13
+     ['Queensborough','Mahon'] 18.48
+     ['Queensborough','The Courts'] 13.82
+     ['Queensborough','China Creek'] 12.97
+     ['Queensborough','Mount Pleasant'] 14.21
+     ['Queensborough','Kirkstone'] 17.66
+     ['Queensborough','Parkgate'] 14.82
+     ['Queensborough','Queensborough'] 0
+     ['Queensborough','UBC'] 23.39
+     ['Queensborough',"Queen's Park"] 4.23
+     ['Queensborough','Town Centre'] 16.2
+     ['Queensborough','Victoria'] 18.01
+     ['UBC','Leeside'] 15.58
+     ['UBC','Hastings'] 14.65
+     ['UBC','Quilchena'] 7.29
+     ['UBC','Pomo Rotary'] 28.91
+     ['UBC','Railside'] 33.77
+     ['UBC','The Plaza'] 10.4
+     ['UBC','Bonsor'] 18.43
+     ['UBC','Strathcona'] 11.68
+     ['UBC','Kensington'] 12.58
+     ['UBC','Mahon'] 13.61
+     ['UBC','The Courts'] 12.51
+     ['UBC','China Creek'] 12
+     ['UBC','Mount Pleasant'] 10.08
+     ['UBC','Kirkstone'] 16.47
+     ['UBC','Parkgate'] 20.9
+     ['UBC','Queensborough'] 23.39
+     ['UBC','UBC'] 0
+     ['UBC',"Queen's Park"] 25.25
+     ['UBC','Town Centre'] 33.38
+     ['UBC','Victoria'] 36.07
+     ["Queen's Park",'Leeside'] 11.91
+     ["Queen's Park",'Hastings'] 12.29
+     ["Queen's Park",'Quilchena'] 17.98
+     ["Queen's Park",'Pomo Rotary'] 8.35
+     ["Queen's Park",'Railside'] 10.73
+     ["Queen's Park",'The Plaza'] 16.17
+     ["Queen's Park",'Bonsor'] 6.83
+     ["Queen's Park",'Strathcona'] 14.89
+     ["Queen's Park",'Kensington'] 12.67
+     ["Queen's Park",'Mahon'] 17.92
+     ["Queen's Park",'The Courts'] 14.14
+     ["Queen's Park",'China Creek'] 13.77
+     ["Queen's Park",'Mount Pleasant'] 15.41
+     ["Queen's Park",'Kirkstone'] 16.46
+     ["Queen's Park",'Parkgate'] 12.52
+     ["Queen's Park",'Queensborough'] 4.23
+     ["Queen's Park",'UBC'] 25.25
+     ["Queen's Park","Queen's Park"] 0
+     ["Queen's Park",'Town Centre'] 11.97
+     ["Queen's Park",'Victoria'] 13.85
+     ['Town Centre','Leeside'] 17.83
+     ['Town Centre','Hastings'] 18.73
+     ['Town Centre','Quilchena'] 26.66
+     ['Town Centre','Pomo Rotary'] 4.54
+     ['Town Centre','Railside'] 2.72
+     ['Town Centre','The Plaza'] 23.05
+     ['Town Centre','Bonsor'] 16.9
+     ['Town Centre','Strathcona'] 21.72
+     ['Town Centre','Kensington'] 21.72
+     ['Town Centre','Mahon'] 21.93
+     ['Town Centre','The Courts'] 20.89
+     ['Town Centre','China Creek'] 21.45
+     ['Town Centre','Mount Pleasant'] 23.43
+     ['Town Centre','Kirkstone'] 19.23
+     ['Town Centre','Parkgate'] 13.68
+     ['Town Centre','Queensborough'] 16.2
+     ['Town Centre','UBC'] 33.38
+     ['Town Centre',"Queen's Park"] 11.97
+     ['Town Centre','Town Centre'] 0
+     ['Town Centre','Victoria'] 2.75
+     ['Victoria','Leeside'] 20.55
+     ['Victoria','Hastings'] 21.44
+     ['Victoria','Quilchena'] 29.29
+     ['Victoria','Pomo Rotary'] 7.17
+     ['Victoria','Railside'] 3.2
+     ['Victoria','The Plaza'] 25.76
+     ['Victoria','Bonsor'] 19.28
+     ['Victoria','Strathcona'] 24.43
+     ['Victoria','Kensington'] 24.28
+     ['Victoria','Mahon'] 24.68
+     ['Victoria','The Courts'] 23.6
+     ['Victoria','China Creek'] 24.12
+     ['Victoria','Mount Pleasant'] 26.09
+     ['Victoria','Kirkstone'] 21.97
+     ['Victoria','Parkgate'] 16.42
+     ['Victoria','Queensborough'] 18.01
+     ['Victoria','UBC'] 36.07
+     ['Victoria',"Queen's Park"] 13.85
+     ['Victoria','Town Centre'] 2.75
+     ['Victoria','Victoria'] 0;
+model;

@@ -14,14 +14,16 @@ ampl.set["P"] = ["Pomo Rotary", "Railside", "Victoria", "Town Centre"]
 
 ampl.param["d"] = distances.stack().to_dict()
 
-ampl.option["solver"] = "cplex"
-ampl.solve()
+ampl.export_data("team_hw5_skate.dat")
 
-totaldist = ampl.get_objective("obj_fun")
-print("New objective value:", totaldist.value())
+# ampl.option["solver"] = "cplex"
+# ampl.solve()
 
-x = ampl.get_variable("x")
-df = x.get_values().to_pandas()
-df.to_csv("Relaxation Result.csv")
+# totaldist = ampl.get_objective("obj_fun")
+# print("New objective value:", totaldist.value())
+
+# x = ampl.get_variable("x")
+# df = x.get_values().to_pandas()
+# df.to_csv("Relaxation Result.csv")
 
 

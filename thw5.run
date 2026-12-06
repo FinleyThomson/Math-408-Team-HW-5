@@ -2,11 +2,11 @@ reset;
 
 option solver cplex;
 
-model Q1_All2.mod;
+model team_hw5_skate.mod;
 
-data thw5.dat;
+data team_hw5_skate.dat;
 
 solve;
 
-display x, z;
+display x;
 
